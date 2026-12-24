@@ -1,0 +1,6 @@
+{
+  "name": "Alerte 112 Bénin",
+  "description": "Application d'urgence Material 3 Expressive pour les habitants du Bénin : accès direct Police (117), Pompiers (118), SAMU (112) et Assistance (138), mode silencieux « Je ne peux pas parler », double repère GPS et relais satellite.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
